@@ -1,0 +1,48 @@
+{
+  "timestamp_utc": "2026-06-21T16:22:18.382733+00:00",
+  "candidate_count": 100000,
+  "dataset_path": "India_runs_data_and_ai_challenge/candidates.jsonl",
+  "load_source": "cache",
+  "load_seconds": 47.204,
+  "rank_seconds": 1.393,
+  "total_seconds": 48.598,
+  "rss_after_load_mb": 4514.23,
+  "peak_rss_mb": 4514.23,
+  "title_families_top_k": {
+    "ai_engineer": 76,
+    "data_engineer": 5,
+    "technical_generalist": 19
+  },
+  "top_5": [
+    {
+      "rank": 1,
+      "candidate_id": "CAND_0002025",
+      "fit_score": 95.88,
+      "title": "Senior AI Engineer"
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAND_0025640",
+      "fit_score": 95.74,
+      "title": "AI Research Engineer"
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAND_0046525",
+      "fit_score": 95.05,
+      "title": "Senior Machine Learning Engineer"
+    },
+    {
+      "rank": 4,
+      "candidate_id": "CAND_0061257",
+      "fit_score": 94.85,
+      "title": "Staff Machine Learning Engineer"
+    },
+    {
+      "rank": 5,
+      "candidate_id": "CAND_0062247",
+      "fit_score": 94.8,
+      "title": "AI Engineer"
+    }
+  ]
+}
